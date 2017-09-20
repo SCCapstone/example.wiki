@@ -1,5 +1,5 @@
 ### Logs
 - [Vidal](Vidal-Personal-Log)
 
-### Personas
+# Personas
 - [Smith](Juan-Smith)
