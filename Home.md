@@ -1,5 +1,5 @@
-Welcome to the example wiki!
+### Logs
+- [Vidal](Vidal-Personal-Log)
 
-one  
-two  
-three  
+### Personas
+- [Smith](Juan-Smith)
